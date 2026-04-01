@@ -3,21 +3,13 @@ import RecentOrders from "./RecentOrders";
 import MonthlyTarget from "./MonthlyTarget";
 import NotificationDropdown from "./NotificationDropdown";
 
-const Dashboard = () => (
-  <div>
-    <header>
+export default function Dashboard() {
+  return (
+    <div>
       <h1>Dashboard</h1>
       <NotificationDropdown />
-    </header>
-
-    <div className="cards">
+      <RecentOrders />
       <MonthlyTarget />
     </div>
-
-    <div className="orders">
-      <RecentOrders />
-    </div>
-  </div>
-);
-
-export default Dashboard;
+  );
+}
